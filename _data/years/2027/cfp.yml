@@ -12,9 +12,9 @@ dates:
 - label: Abstract Notification
   value: From November 24, 2026
 - label: Paper Submission Deadline
-  value: January 5, 2027
-- label: Proceedings Paper Notification
   value: January 12, 2027
+- label: Proceedings Paper Notification
+  value: January 19, 2027
 - label: Camera-ready paper
   value: February 1, 2027
 sections:
@@ -23,7 +23,7 @@ sections:
     Authors are invited to submit abstracts and indicate if they will
     submit a short or full paper. This is a two step process and authors
     will first submit the abstract (November 29th, 2026) and later submit
-    the short or full paper (January 5th, 2027).
+    the short or full paper (January 12th, 2027).
 - title: Full Papers
   body: |-
     Authors are invited to submit original papers of between ten and
